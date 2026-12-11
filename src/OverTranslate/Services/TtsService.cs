@@ -61,7 +61,7 @@ public class TtsService : IDisposable
     {
         if (_player != null) return _player;
 
-        var player = new MediaPlayer();
+        var player = new MediaPlayer { Volume = 1.0f };
         // Natural end / playback error must flip the button back to "play".
         player.MediaEnded += (_, _) =>
         {
